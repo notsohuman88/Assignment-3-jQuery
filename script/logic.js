@@ -5,7 +5,7 @@
 // each canvas need to amount up to 9 (length 8)
 
 const gameTitle = $("h1");
-gameTitle.text("NANPURE")
+gameTitle.text("ナンプレ")
 $("#header-title").prepend(gameTitle)
 gameTitle.addClass("header__title")
 console.log(`${gameTitle.length}`)
