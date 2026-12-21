@@ -15,3 +15,11 @@ gameDescription.addClass("header__subtitle")
 console.log(`${gameDescription.length}`)
 
 // create canvas
+
+// create footer
+
+const pageFooter = $("p:last");
+pageFooter.text("© Fatima 2027")
+$("#footer-content").append()
+pageFooter.addClass("footer__content")
+console.log(`${pageFooter.length}`)
