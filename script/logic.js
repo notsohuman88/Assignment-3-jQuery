@@ -1,4 +1,5 @@
 // create title
 // add game instructions
-// create a box with 9 boxes inside of it
-//
+// create a canvas
+// add 9 boxes inside of canvas
+// each canvas need to amount up to 9 (length 8)
