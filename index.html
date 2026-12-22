@@ -4,8 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ナンプレ</title>
-    <style>@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Geist+Pixel&display=swap');</style>
     <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Geist+Pixel&display=swap" rel="stylesheet">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
     <script src="./script/layout.js" defer></script>
     <script src="./script/logic.js" defer></script>
@@ -13,9 +15,11 @@
 <body>
     <header class="header">
         <h1 id="header-title">ナンプレ</h1>
-        <p id="header-subtitle"></p>
     </header>
     <main class="main">
+        <section class="text__container">
+            <p id="subtitle"></p>
+        </section>
         <canvas id="game" class="game" height="450px" width="450px"></canvas>
     </main>
     <footer class="footer">

@@ -10,8 +10,8 @@ console.log(`${gameTitle.length}`)
 
 const gameDescription = $("p:first");
 gameDescription.text("Nanpure (Number Place) is a Japanese logical based puzzle.")
-$("#header-subtitle").prepend(gameTitle)
-gameDescription.addClass("header__subtitle")
+$("#subtitle").prepend()
+gameDescription.addClass("subtitle")
 console.log(`${gameDescription.length}`)
 
 // create canvas
